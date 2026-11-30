@@ -1,0 +1,10 @@
+{
+  "name": "javascript-do-basico-ao-avancado",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test testes/*.test.mjs",
+    "exemplo": "node modulos/01-fundamentos/exemplo.mjs"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+projetos/01-cli-financas/dados.json
+coverage/
